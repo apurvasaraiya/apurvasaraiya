@@ -1,6 +1,1 @@
-<a href="https://apurvasaraiya.github.io">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="dark_pixel.svg">
-    <img alt="apurvasaraiya — terminal profile" src="light_pixel.svg">
-  </picture>
-</a>
+[![Hi, I’m Apurva — Tinkerer. A ghost in a blue beanie types beside a smiling CRT.](./banner.png)](https://apurvasaraiya.github.io)
